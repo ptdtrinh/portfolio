@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr Trinh Pham — AI/ML Researcher · Computer Vision</title>
+  <title>Trinh Pham — Senior AI/ML Researcher · Computer Vision</title>
   <meta name="description" content="Trinh Pham — Senior AI/ML researcher (PhD) building production computer vision systems: multi-camera person re-identification, cargo X-ray inspection, real-time video analytics, surgical vision and geospatial intelligence.">
-  <meta property="og:title" content="Dr Trinh Pham — AI/ML Researcher">
+  <meta property="og:title" content="Trinh Pham — Senior AI/ML Researcher">
   <meta property="og:description" content="Production computer vision: Re-ID, X-ray inspection, real-time video analytics, surgical vision, geospatial AI. MICCAI SurgVU 2024 award winner.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Cpath d='M14 14h12v6h-6v6h-6zM38 14h12v12h-6v-6h-6zM14 38h6v6h6v6H14zM44 38h6v12H38v-6h6z' fill='%2345f0c0'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%2345f0c0'/%3E%3C/svg%3E">
@@ -41,14 +41,14 @@
 <section class="hero">
   <div class="container hero__inner">
     <div class="hero__text">
-      <p class="eyebrow reveal"><span class="dot"></span> Dr Trinh Pham · AI/ML Researcher · Seoul, South Korea</p>
+      <p class="eyebrow reveal"><span class="dot"></span> Trinh Pham · Senior AI/ML Researcher · Seoul, South Korea</p>
       <h1 class="hero__title reveal">
         I build computer vision systems that <span class="grad">run in production</span>, not just in notebooks.
       </h1>
       <p class="hero__lead reveal">
-        Applied AI researcher with a PhD in Electronics &amp; Electrical Engineering and end-to-end experience from data
-        processing and model development to optimization and production deployment. Multi-camera person re-identification,
-        industrial video analytics, cargo X-ray inspection, surgical video understanding and geospatial intelligence.
+        PhD in Electronics &amp; Electrical Engineering with end-to-end ownership of data strategy, algorithm design,
+        model evaluation, optimization and deployment. Multi-camera person re-identification, cargo X-ray inspection,
+        real-time video analytics, surgical vision and geospatial intelligence.
       </p>
       <div class="hero__cta reveal">
         <a href="#projects" class="btn btn--primary">See the work</a>
@@ -76,9 +76,9 @@
 
   <div class="container">
     <ul class="stats reveal">
-      <li class="stat"><span class="stat__num" data-count="4" data-suffix="M">0</span><span class="stat__label">images used to fine-tune the Re-ID appearance model</span></li>
+      <li class="stat"><span class="stat__num" data-count="4" data-suffix="M">0</span><span class="stat__label">training images for the Re-ID representation model</span></li>
       <li class="stat"><span class="stat__num" data-count="20" data-suffix="+">0</span><span class="stat__label">concurrent video channels in production analytics</span></li>
-      <li class="stat"><span class="stat__num" data-count="93" data-suffix="%">0</span><span class="stat__label">trajectory success across 5 cameras, ~60 people, 10 one-hour windows</span></li>
+      <li class="stat"><span class="stat__num" data-count="93" data-suffix="%">0</span><span class="stat__label">trajectory success across 5 cameras, ~60 people</span></li>
       <li class="stat"><span class="stat__num" data-count="11" data-suffix=" TB">0</span><span class="stat__label">of video collected over 47 days (2,402 camera-hours)</span></li>
       <li class="stat"><span class="stat__num">2<sup>nd</sup></span><span class="stat__label">place, MICCAI SurgVU 2024 + Best Methodology Report</span></li>
     </ul>
@@ -146,13 +146,10 @@
           <div class="job__block">
             <h4>Multi-camera person re-identification (Re-ID)</h4>
             <ul>
-              <li>Built an end-to-end person Re-ID pipeline supporting up to <b>20 cameras</b> in the company's indoor test environment; evaluated same-day identity continuity across five office and hallway cameras with ~60 distinct people.</li>
-              <li>Designed a <b>two-stage matching system</b>: live identity assignment from view-specific ArcFace face features, Qwen3-VL-8B clothing attributes and DeepGaitV2 gait embeddings, followed by offline MGN appearance consolidation with majority-vote merging and face-based safeguards.</li>
-              <li>Implemented YOLO26 pose detection and BoT-SORT tracking with head-keypoint anchoring so background faces never contaminate tracked identities, plus separate frontal/left/right face banks for view-matched comparison.</li>
-              <li>Fine-tuned an MGN (ResNet-50) appearance model on <b>~4 million images</b> from the Korean NIA person Re-ID dataset; restricted appearance matching to offline consolidation to reduce confusion between similarly dressed people.</li>
-              <li>Defined trajectory-success, false-merge and false-split metrics; preliminary evaluation over 10 one-hour windows reached <b>93% trajectory success</b> with 16.9% false merges and 13.6% false splits.</li>
-              <li>Collected 2,402 camera-hours (11 TB) over 47 recording days; built an operator gallery for match review, identity merging and cross-camera route/timeline tracing, and a description-based person-search prototype.</li>
-              <li class="patent"><b>Patent application</b> for multi-camera person Re-ID: No. 10-2026-0136090 (South Korea; examination requested).</li>
+              <li>Architected an end-to-end person identification and tracking pipeline supporting up to <b>20 cameras</b>; evaluated identity continuity with five cameras and ~60 individuals indoors.</li>
+              <li>Designed a two-stage identity matching framework combining <b>face, appearance, gait and visual-semantic attributes</b>, with online assignment and offline identity consolidation to cut cross-camera mismatches.</li>
+              <li>Built tracking, face-quality safeguards, identity review workflows and description-based person search; trained the appearance model on <b>~4 million images</b>.</li>
+              <li><b>93% trajectory success</b> (16.9% false merges, 13.6% false splits) in preliminary evaluation; collected 2,402 camera-hours (11 TB) over 47 days; patent application filed (No. 10-2026-0136090, examination requested).</li>
             </ul>
           </div>
           <div class="job__block">
@@ -166,12 +163,11 @@
           <div class="job__block">
             <h4>Industrial video analytics &amp; VMS integration</h4>
             <ul>
-              <li>Designed and deployed a scalable real-time analytics system for VMS platforms, running detection models for helmets, PPE, license plates and fire/smoke across <b>20+ concurrent channels</b> with multi-stream inference in production.</li>
-              <li>Integrated multiple AI plugins into one unified VMS architecture; architected backend workflows on VMS APIs for video streams, inference results, events, alarms and ROI detection logic.</li>
-              <li>Led performance optimization for low-latency, stable, long-running deployments, balancing throughput, reliability and hardware constraints.</li>
+              <li>Designed and deployed multi-stream analytics for safety equipment, license plates and fire/smoke across <b>20+ concurrent channels</b>.</li>
+              <li>Integrated inference services with the video management system: event and alarm workflows, ROI logic, and performance tuning for reliable long-running operation.</li>
             </ul>
           </div>
-          <ul class="chips"><li>Python</li><li>PyTorch</li><li>C++</li><li>CUDA</li><li>TensorRT</li><li>Vision-language models</li><li>ViT</li><li>Docker</li><li>OpenCV</li><li>FFmpeg</li><li>ONNX</li><li>Multi-GPU</li></ul>
+          <ul class="chips"><li>PyTorch</li><li>C++</li><li>CUDA</li><li>TensorRT</li><li>ONNX</li><li>FFmpeg</li><li>Re-ID</li><li>Synthetic data</li></ul>
         </div>
       </article>
 
@@ -183,10 +179,9 @@
             <p class="job__org">Hutom Inc. · South Korea</p>
           </header>
           <ul>
-            <li>Evaluated and deployed MaskDINO, Detectron2 and MMSegmentation frameworks for surgical instrument and organ recognition, reaching <b>segmentation AP above 78%</b>.</li>
-            <li>Extracted temporal and motion features from surgical video for <b>automated skill assessment</b> and analysis of surgical outcomes.</li>
-            <li>Used EVA02 and Detectron2 to analyze tool trajectories: segment count, duration, velocity, path length, economy of area and idle time.</li>
-            <li>Applied ViT, EVA02 and Detectron2-based models to segment kidney regions for 3D representation despite ambiguous surface features.</li>
+            <li>Developed surgical video understanding for instrument and organ recognition, reaching <b>segmentation AP above 78%</b>.</li>
+            <li>Built temporal and motion analysis to quantify tool trajectories, duration, velocity, path length and idle time for <b>surgical skill assessment</b>.</li>
+            <li>Investigated robust kidney-region segmentation and 3D-oriented visual representation under ambiguous tissue boundaries.</li>
           </ul>
           <ul class="chips"><li>MaskDINO</li><li>EVA-02</li><li>Detectron2</li><li>MMSegmentation</li><li>ViT</li></ul>
         </div>
@@ -213,7 +208,7 @@
               <li>Led labeling and forest change-detection workflows (95% label accuracy); transferred a Vietnam-trained model to Sobaeksan National Park with few labels at &gt;80% detection accuracy.</li>
             </ul>
           </div>
-          <ul class="chips"><li>PyTorch</li><li>YOLOv5</li><li>U-Net / FPN / LinkNet</li><li>Few-shot learning</li><li>Super-resolution</li><li>QGIS</li><li>OpenStreetMap</li></ul>
+          <ul class="chips"><li>YOLOv5</li><li>U-Net / FPN / LinkNet</li><li>Few-shot learning</li><li>Super-resolution</li><li>OpenStreetMap</li></ul>
         </div>
       </article>
 
@@ -224,7 +219,7 @@
             <h3>PhD, Electronics &amp; Electrical Engineering</h3>
             <p class="job__org">Dongguk University · Seoul</p>
           </header>
-          <p>Researched deep learning, computer vision and image processing, focused on facial expression recognition in images and videos; published first-author papers in IEEE journals and conference proceedings. BSc, University of Science (2009–2012), focused on computer vision, robotics and image processing.</p>
+          <p>Research in computer vision, deep learning, image processing and facial expression recognition, with first-author IEEE journal and conference publications. BSc in Computer Vision &amp; Robotics, University of Science (2009–2012).</p>
         </div>
       </article>
 
@@ -261,28 +256,26 @@
           </svg>
         </div>
         <div class="card__body">
-          <span class="card__kicker mono">Infiniq · 2025 — present · patent application 10-2026-0136090</span>
+          <span class="card__kicker mono">Infiniq · 2025 — present · patent filed</span>
           <h3>Multi-camera person re-identification</h3>
-          <p>Identity continuity across up to 20 cameras from ArcFace faces, Qwen3-VL clothing attributes, DeepGaitV2 gait and MGN appearance.</p>
+          <p>Identity continuity across up to 20 cameras using face, appearance, gait and visual-semantic attributes.</p>
           <ul class="card__metrics"><li><b>93%</b> trajectory success</li><li><b>4M</b> training images</li><li><b>11 TB</b> collected</li></ul>
-          <ul class="chips chips--sm"><li>ArcFace</li><li>Qwen3-VL-8B</li><li>DeepGaitV2</li><li>MGN</li><li>YOLO26</li><li>BoT-SORT</li></ul>
+          <ul class="chips chips--sm"><li>Re-ID</li><li>Tracking</li><li>Representation learning</li><li>Vision-language</li></ul>
         </div>
         <div class="card__full" hidden>
           <h4>What I did</h4>
           <ul>
-            <li>Built an end-to-end person Re-ID pipeline supporting up to 20 cameras in the company's indoor test environment; evaluated same-day identity continuity across five office and hallway cameras with approximately 60 distinct people.</li>
-            <li>Designed a two-stage matching system: live identity assignment using view-specific ArcFace features, Qwen3-VL-8B clothing attributes and DeepGaitV2 gait embeddings, then offline MGN appearance-based consolidation with majority-vote merging and face-based safeguards.</li>
-            <li>Implemented YOLO26 pose detection and BoT-SORT tracking with head-keypoint anchoring to keep background faces out of tracked identities, and separate frontal/left/right face banks for view-matched comparison.</li>
-            <li>Fine-tuned an MGN (ResNet-50) appearance model on approximately 4 million images from the Korean NIA person Re-ID dataset; restricted appearance matching to offline consolidation to reduce confusion between similarly dressed people.</li>
-            <li>Built an operator gallery for match review, identity merging and cross-camera route/timeline tracing, plus a description-based person-search prototype.</li>
+            <li>Architected the end-to-end identification and tracking pipeline supporting up to 20 cameras; evaluated identity continuity using five cameras and ~60 individuals in an indoor environment.</li>
+            <li>Designed a two-stage identity matching framework (face + appearance + gait + visual-semantic attributes) with online assignment and offline identity consolidation to reduce cross-camera mismatches.</li>
+            <li>Built tracking, face-quality safeguards, identity review workflows and description-based person search.</li>
+            <li>Trained the appearance representation model on approximately 4 million images.</li>
           </ul>
           <h4>Results</h4>
           <ul>
-            <li>Defined trajectory-success, false-merge and false-split metrics; over 10 one-hour windows: 93% trajectory success, 16.9% false merges, 13.6% false splits.</li>
-            <li>Collected 2,402 camera-hours (11 TB) over 47 recording days.</li>
+            <li>93% trajectory success with 16.9% false merges and 13.6% false splits in preliminary evaluation.</li>
+            <li>Collected 2,402 camera-hours (11 TB) over 47 days.</li>
+            <li>Patent application No. 10-2026-0136090, examination requested.</li>
           </ul>
-          <h4>Patent</h4>
-          <ul><li>Patent application for multi-camera person Re-ID: No. 10-2026-0136090, South Korea, examination requested.</li></ul>
         </div>
       </article>
 
@@ -567,19 +560,19 @@
       <div class="skill reveal">
         <h3><span class="skill__n mono">A</span>Research &amp; perception</h3>
         <ul class="chips chips--lg">
-          <li class="hot">Object detection</li><li class="hot">Instance / semantic segmentation</li><li class="hot">Multi-camera Re-ID</li><li>Target tracking</li><li class="hot">Vision-language models</li><li>Vision Transformers</li><li class="hot">Synthetic data generation</li><li>Change detection</li><li>Domain adaptation / few-shot</li><li>Remote sensing</li><li>Super-resolution</li>
+          <li class="hot">Object detection</li><li class="hot">Instance / semantic segmentation</li><li class="hot">Multi-camera Re-ID</li><li>Multi-object tracking</li><li class="hot">Synthetic data generation</li><li>Cross-domain generalization</li><li>Representation learning</li><li>Vision-language systems</li><li>Change detection</li><li>Few-shot / transfer learning</li><li>Super-resolution</li>
         </ul>
       </div>
       <div class="skill reveal">
         <h3><span class="skill__n mono">B</span>Engineering &amp; deployment</h3>
         <ul class="chips chips--lg">
-          <li class="hot">Python</li><li class="hot">C++</li><li>SQL</li><li>Bash</li><li class="hot">PyTorch</li><li class="hot">CUDA</li><li class="hot">TensorRT</li><li>ONNX</li><li>OpenCV</li><li>FFmpeg</li><li>Docker</li><li>Linux</li><li>Git</li><li>Model quantization</li><li>Edge deployment</li><li>Multi-GPU resource management</li><li>VMS / event-driven APIs</li>
+          <li class="hot">Python</li><li class="hot">C++</li><li>SQL</li><li class="hot">PyTorch</li><li class="hot">CUDA</li><li class="hot">TensorRT</li><li>ONNX</li><li>OpenCV</li><li>FFmpeg</li><li>Docker</li><li>Linux</li><li>Git</li><li>Real-time inference</li><li>Model optimization</li><li>VMS / event-driven APIs</li>
         </ul>
       </div>
       <div class="skill reveal">
         <h3><span class="skill__n mono">C</span>Frameworks &amp; models</h3>
         <ul class="chips chips--lg">
-          <li>YOLOv5 / YOLO26</li><li>BoT-SORT</li><li>ArcFace</li><li>MGN</li><li>DeepGaitV2</li><li>Qwen3-VL</li><li>Detectron2</li><li>MaskDINO</li><li>EVA-02</li><li>ViT</li><li>MMSegmentation</li><li>U-Net / FPN / LinkNet</li><li>QGIS</li>
+          <li>YOLOv5</li><li>Detectron2</li><li>MaskDINO</li><li>EVA-02</li><li>ViT</li><li>MMSegmentation</li><li>U-Net / FPN / LinkNet</li>
         </ul>
       </div>
       <div class="skill reveal">
@@ -613,14 +606,14 @@
         <div>
           <h3>MICCAI SurgVU 2024</h3>
           <p>2nd place, Surgical Tool Classification &amp; Localization · 5th place, Surgical Task Recognition · <strong>Best Methodology Report Award</strong> (Team InspireLab).</p>
-          <p class="award__links"><a href="https://surgvu24.grand-challenge.org/results/" target="_blank" rel="noopener">Results ↗</a> <a href="https://arxiv.org/pdf/2305.07152v4" target="_blank" rel="noopener">Paper: SurgToolLoc and SurgVU Challenges Results 2022–2025 ↗</a></p>
+          <p class="award__links"><a href="https://surgvu24.grand-challenge.org/results/" target="_blank" rel="noopener">Results ↗</a> <a href="https://arxiv.org/pdf/2305.07152v4" target="_blank" rel="noopener">Paper ↗</a></p>
         </div>
       </article>
       <article class="award reveal">
         <span class="award__icon">📜</span>
         <div>
           <h3>Patent application</h3>
-          <p>Multi-camera person re-identification. Korean patent application No. 10-2026-0136090, examination requested (Infiniq, 2026).</p>
+          <p>Multi-camera person identification and tracking system. Korean patent application No. 10-2026-0136090, examination requested.</p>
         </div>
       </article>
       <article class="award reveal">
@@ -628,9 +621,9 @@
         <div>
           <h3>First-author publications</h3>
           <ol class="pubs">
-            <li>Facial action units-based image retrieval for facial expression recognition. <em>IEEE Access</em>, vol. 7, pp. 5200–5207, 2019.</li>
-            <li>Facial action units for training convolutional neural networks. <em>IEEE Access</em>, vol. 7, pp. 77816–77824, 2019.</li>
-            <li>Moving object detection with Kinect v2. <em>IEEE International Conference on Consumer Electronics-Asia (ICCE-Asia)</em>, 2016.</li>
+            <li>Facial action units-based image retrieval for facial expression recognition. <em>IEEE Access</em>, 2019.</li>
+            <li>Facial action units for training convolutional neural networks. <em>IEEE Access</em>, 2019.</li>
+            <li>Moving object detection with Kinect v2. <em>IEEE ICCE-Asia</em>, 2016.</li>
           </ol>
         </div>
       </article>
@@ -651,7 +644,7 @@
     <div class="contact reveal">
       <span class="section__index mono">06</span>
       <h2>Let's build something that runs.</h2>
-      <p>Open to AI/ML research and applied-engineering roles in computer vision and AI systems. Based in South Korea with F-5 permanent residency. English, Korean and Vietnamese.</p>
+      <p>Open to senior AI/ML research and applied-engineering roles in computer vision and AI systems. Based in South Korea with F-5 permanent residency. English, Korean and Vietnamese.</p>
       <div class="contact__actions">
         <a class="btn btn--primary" href="mailto:ptdoantrinh2691@gmail.com">ptdoantrinh2691@gmail.com</a>
         <a class="btn btn--ghost" href="https://www.linkedin.com/in/trinh-pham-612a621b2/" target="_blank" rel="noopener">LinkedIn ↗</a>
