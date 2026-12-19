@@ -97,7 +97,7 @@
         <p class="big">
           I am an applied AI researcher who cares as much about <strong>system stability, latency and long-running operation</strong>
           as about model accuracy. Over five years in Korean industry I have shipped AI into satellite-imagery products,
-          surgical-video analytics, e-commerce data science and a 20+ channel video management platform.
+          surgical-video analytics and a 20+ channel video management platform.
         </p>
         <p>
           My work spans the whole lifecycle: defining the data strategy, generating synthetic data when labels are scarce,
@@ -119,7 +119,6 @@
           <li><span class="domains__icon">🛃</span><div><strong>Cargo X-ray inspection</strong><small>Synthetic data, concealed firearms / weapons / drugs detection</small></div></li>
           <li><span class="domains__icon">🩺</span><div><strong>Surgical vision</strong><small>Instrument &amp; organ segmentation, skill assessment, 3D kidney representation</small></div></li>
           <li><span class="domains__icon">🛰️</span><div><strong>Geospatial intelligence</strong><small>Building / forest change detection, maritime &amp; aerial targets, road analytics</small></div></li>
-          <li><span class="domains__icon">🛒</span><div><strong>Applied data science</strong><small>Recommenders, fraud detection, pricing analytics</small></div></li>
         </ul>
       </div>
     </div>
@@ -132,7 +131,7 @@
     <div class="section__head reveal">
       <span class="section__index mono">02</span>
       <h2>Experience</h2>
-      <p class="section__lead">Five years, four companies, one thread: taking vision models from idea to a service that keeps running.</p>
+      <p class="section__lead">Five years, three companies, one thread: taking vision models from idea to a service that keeps running.</p>
     </div>
 
     <div class="timeline">
@@ -169,23 +168,6 @@
             </ul>
           </div>
           <ul class="chips"><li>PyTorch</li><li>C++</li><li>CUDA</li><li>TensorRT</li><li>ONNX</li><li>FFmpeg</li><li>Re-ID</li><li>Synthetic data</li></ul>
-        </div>
-      </article>
-
-      <article class="job reveal">
-        <div class="job__when mono"><span class="job__pill">2024 — 2025</span></div>
-        <div class="job__body">
-          <header class="job__head">
-            <h3>Applied Data Scientist</h3>
-            <p class="job__org">Inspired Lab (InspiredLab Tech.)</p>
-          </header>
-          <ul>
-            <li>Session-based <b>recommender system</b> for an e-commerce platform: 76% top-k accuracy on clicks and orders, driving an <b>18% increase in CTR</b>.</li>
-            <li><b>Credit card fraud detection</b> at a 0.5% fraud rate: SMOTE resampling and tuned XGBoost, reaching 93% precision / 85% recall.</li>
-            <li><b>Insurance pricing analytics</b>: regression models for premium customers (MAE $420) and business insights on pricing drivers and segments.</li>
-            <li>Team InspireLab at <b>MICCAI SurgVU 2024</b>: 2nd place in surgical tool detection, 5th in task recognition, Best Methodology Report award.</li>
-          </ul>
-          <ul class="chips"><li>XGBoost</li><li>CatBoost</li><li>Feature engineering</li><li>Rerankers</li><li>Imbalanced data</li></ul>
         </div>
       </article>
 
@@ -259,7 +241,6 @@
       <button class="filter" data-filter="production">Production AI</button>
       <button class="filter" data-filter="medical">Surgical vision</button>
       <button class="filter" data-filter="geo">Geospatial</button>
-      <button class="filter" data-filter="ds">Data science</button>
     </div>
 
     <div class="grid" id="projectGrid">
@@ -563,78 +544,6 @@
         </div>
       </article>
 
-      <!-- Recommender -->
-      <article class="card reveal" data-cat="ds" tabindex="0">
-        <div class="card__media card__media--gen gen-rec" aria-hidden="true">
-          <svg viewBox="0 0 400 220" class="gen">
-            <g class="gen__bars"><rect x="40" y="120" width="36" height="60"/><rect x="96" y="90" width="36" height="90"/><rect x="152" y="60" width="36" height="120"/><rect x="208" y="105" width="36" height="75"/><rect x="264" y="40" width="36" height="140" class="hot"/><rect x="320" y="130" width="36" height="50"/></g>
-            <text x="40" y="205" class="gen__txt">session → candidates → rerank · top-k 76% · CTR +18%</text>
-          </svg>
-        </div>
-        <div class="card__body">
-          <span class="card__kicker mono">Inspired Lab · e-commerce</span>
-          <h3>Session-based recommender system</h3>
-          <p>Co-visitation candidates plus a gradient-boosted reranker to personalize product ranking.</p>
-          <ul class="card__metrics"><li><b>76%</b> top-k accuracy</li><li><b>+18%</b> CTR</li></ul>
-          <ul class="chips chips--sm"><li>XGBoost</li><li>CatBoost</li><li>Reranker</li></ul>
-        </div>
-        <div class="card__full" hidden>
-          <h4>What I did</h4>
-          <ul>
-            <li>Developed a session-based recommender system to enhance product discovery and boost engagement on an e-commerce platform.</li>
-            <li>Built a co-visitation matrix for candidate generation and a reranker model (XGBoost, CatBoost) for final ranking.</li>
-          </ul>
-          <h4>Results</h4><ul><li>76% top-k accuracy predicting clicks and orders, leading to an 18% increase in click-through rate.</li></ul>
-        </div>
-      </article>
-
-      <!-- Fraud -->
-      <article class="card reveal" data-cat="ds" tabindex="0">
-        <div class="card__media card__media--gen gen-fraud" aria-hidden="true">
-          <svg viewBox="0 0 400 220" class="gen">
-            <path class="gen__roc" d="M40 180 C 60 60, 120 40, 360 40"/>
-            <path class="gen__diag" d="M40 180 L360 40"/>
-            <g class="gen__pts"><circle cx="90" cy="150" r="3"/><circle cx="140" cy="120" r="3"/><circle cx="200" cy="90" r="3"/><circle cx="260" cy="70" r="3"/><circle cx="110" cy="60" r="4" class="hot"/><circle cx="300" cy="160" r="4" class="hot"/></g>
-            <text x="40" y="205" class="gen__txt">fraud rate 0.5% · precision 0.93 · recall 0.85</text>
-          </svg>
-        </div>
-        <div class="card__body">
-          <span class="card__kicker mono">Inspired Lab · fintech</span>
-          <h3>Credit card fraud detection</h3>
-          <p>Fraud pipeline on a 0.5% positive rate using SMOTE, stratified CV and tuned gradient boosting.</p>
-          <ul class="card__metrics"><li><b>93%</b> precision</li><li><b>85%</b> recall</li></ul>
-          <ul class="chips chips--sm"><li>SMOTE</li><li>StratifiedKFold</li><li>Focal loss</li></ul>
-        </div>
-        <div class="card__full" hidden>
-          <h4>What I did</h4>
-          <ul>
-            <li>Designed a fraud detection pipeline for credit card transactions with a 0.5% fraud rate, tackling class imbalance with resampling (SMOTE) and model tuning.</li>
-            <li>Trained an XGBoost classifier (benchmarked against CatBoost, Random Forest and focal-loss variants) with stratified k-fold validation and ROC analysis.</li>
-          </ul>
-          <h4>Results</h4><ul><li>93% precision and 85% recall, minimizing false positives while capturing high-risk transactions.</li></ul>
-        </div>
-      </article>
-
-      <!-- Insurance -->
-      <article class="card reveal" data-cat="ds" tabindex="0">
-        <div class="card__media card__media--light"><img src="assets/img/insurance.webp" alt="Box plots and histograms of BMI against region, gender, children and smoking" loading="lazy"></div>
-        <div class="card__body">
-          <span class="card__kicker mono">Inspired Lab · insurance</span>
-          <h3>Insurance pricing analytics</h3>
-          <p>Regression models for premium customers from demographic and health features, with actionable pricing insights.</p>
-          <ul class="card__metrics"><li><b>$420</b> MAE</li></ul>
-          <ul class="chips chips--sm"><li>EDA</li><li>Feature engineering</li><li>XGBoost</li></ul>
-        </div>
-        <div class="card__full" hidden>
-          <h4>What I did</h4>
-          <ul>
-            <li>Built predictive models to estimate insurance amounts for premium customers from age, income, marital status, education, occupation and health status (MAE $420).</li>
-            <li>Extracted business insights to identify pricing drivers and customer segments, enabling better premium optimization and targeting.</li>
-          </ul>
-          <p class="muted">Demo data: Kaggle insurance-claims dataset.</p>
-        </div>
-      </article>
-
     </div>
   </div>
 </section>
@@ -663,13 +572,13 @@
       <div class="skill reveal">
         <h3><span class="skill__n mono">C</span>Frameworks &amp; models</h3>
         <ul class="chips chips--lg">
-          <li>YOLOv5</li><li>Detectron2</li><li>MaskDINO</li><li>EVA-02</li><li>ViT</li><li>MMSegmentation</li><li>U-Net / FPN / LinkNet</li><li>XGBoost</li><li>CatBoost</li>
+          <li>YOLOv5</li><li>Detectron2</li><li>MaskDINO</li><li>EVA-02</li><li>ViT</li><li>MMSegmentation</li><li>U-Net / FPN / LinkNet</li>
         </ul>
       </div>
       <div class="skill reveal">
         <h3><span class="skill__n mono">D</span>Domains</h3>
         <ul class="chips chips--lg">
-          <li>Cargo X-ray inspection</li><li>Medical &amp; surgical video</li><li>Industrial video management</li><li>Satellite / aerial imagery</li><li>Geospatial change detection</li><li>E-commerce &amp; fintech data science</li>
+          <li>Cargo X-ray inspection</li><li>Medical &amp; surgical video</li><li>Industrial video management</li><li>Satellite / aerial imagery</li><li>Geospatial change detection</li>
         </ul>
       </div>
     </div>
