@@ -335,3 +335,7 @@ body.modal-open{overflow:hidden}
   .modal__body{padding:1.4rem 1.2rem 1.8rem}
   .nav__cv{display:none}
 }
+
+/* patent highlight in the Re-ID experience block */
+.job ul li.patent{margin-top:.7rem;padding:.6rem .8rem .6rem 2rem;border:1px solid rgba(255,209,102,.4);border-radius:8px;background:rgba(255,209,102,.07);color:var(--text)}
+.job ul li.patent::before{left:.8rem;top:1.05em;background:var(--hot)}
