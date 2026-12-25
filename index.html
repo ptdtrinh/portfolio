@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trinh Pham — Senior AI/ML Researcher · Computer Vision</title>
-  <meta name="description" content="Trinh Pham — Senior AI/ML researcher (PhD) building production computer vision systems: multi-camera person re-identification, cargo X-ray inspection, real-time video analytics, surgical vision and geospatial intelligence.">
+  <meta name="description" content="Trinh Pham — Senior AI/ML researcher (PhD) building production computer vision systems: multi-camera person re-identification, X-ray security screening, real-time video analytics, surgical vision and geospatial intelligence.">
   <meta property="og:title" content="Trinh Pham — Senior AI/ML Researcher">
   <meta property="og:description" content="Production computer vision: Re-ID, X-ray inspection, real-time video analytics, surgical vision, geospatial AI. MICCAI SurgVU 2024 award winner.">
   <meta property="og:type" content="website">
@@ -47,7 +47,7 @@
       </h1>
       <p class="hero__lead reveal">
         PhD in Electronics &amp; Electrical Engineering with end-to-end ownership of data strategy, algorithm design,
-        model evaluation, optimization and deployment. Multi-camera person re-identification, cargo X-ray inspection,
+        model evaluation, optimization and deployment. Multi-camera person re-identification, X-ray security screening,
         real-time video analytics, surgical vision and geospatial intelligence.
       </p>
       <div class="hero__cta reveal">
@@ -116,7 +116,7 @@
         <h3 class="sub">Domains I have shipped in</h3>
         <ul class="domains">
           <li><span class="domains__icon">📹</span><div><strong>Industrial video analytics</strong><small>Multi-camera Re-ID, PPE, license plates, fire &amp; smoke, VMS integration</small></div></li>
-          <li><span class="domains__icon">🛃</span><div><strong>Cargo X-ray inspection</strong><small>Synthetic data, concealed firearms / weapons / drugs detection</small></div></li>
+          <li><span class="domains__icon">🛃</span><div><strong>X-ray security screening</strong><small>Synthetic data generation, multi-view concealed object detection &amp; classification</small></div></li>
           <li><span class="domains__icon">🩺</span><div><strong>Surgical vision</strong><small>Instrument &amp; organ segmentation, skill assessment, 3D kidney representation</small></div></li>
           <li><span class="domains__icon">🛰️</span><div><strong>Geospatial intelligence</strong><small>Building / forest change detection, maritime &amp; aerial targets, road analytics</small></div></li>
         </ul>
@@ -154,11 +154,11 @@
             </ul>
           </div>
           <div class="job__block">
-            <h4>Cargo X-ray concealed object detection &amp; classification</h4>
+            <h4>X-ray-based concealed object detection &amp; classification</h4>
             <ul>
-              <li>Built a <b>synthetic X-ray data pipeline</b> that composites real cargo container scans with concealed-object imagery from different scanners, solving the lack of labels for firearms, knives, weapons and drugs.</li>
-              <li>Designed detection and classification workflows for TOP/SIDE views that account for object placement, concealment conditions and cross-scanner imaging differences.</li>
-              <li><b>92% detection mAP and 89% classification accuracy</b> on an exclusively real-world X-ray test set, proving synthetic-to-real generalization.</li>
+              <li>Developed a <b>synthetic X-ray data generation pipeline</b> to address limited annotated data for security screening applications.</li>
+              <li>Designed and implemented <b>multi-view object detection and classification</b> workflows, accounting for variations in object placement and imaging conditions.</li>
+              <li>Achieved <b>92% detection mAP and 89% classification accuracy</b> on an evaluation dataset, demonstrating strong model generalization.</li>
             </ul>
           </div>
           <div class="job__block">
@@ -288,24 +288,24 @@
             <rect x="30" y="60" width="340" height="110" rx="4" class="gen__container"/>
             <g class="gen__cargo"><rect x="50" y="80" width="60" height="70"/><rect x="120" y="95" width="90" height="55"/><rect x="220" y="75" width="50" height="75"/><rect x="280" y="100" width="70" height="50"/></g>
             <g class="gen__hot"><rect x="150" y="110" width="30" height="18"/><text x="150" y="105" class="gen__txt">firearm 0.94</text></g>
-            <text x="30" y="200" class="gen__txt">synthetic → real · TOP / SIDE views</text>
+            <text x="30" y="200" class="gen__txt">synthetic data · multi-view detection &amp; classification</text>
           </svg>
         </div>
         <div class="card__body">
           <span class="card__kicker mono">Infiniq · 2025 — present</span>
-          <h3>Cargo X-ray concealed object detection</h3>
-          <p>Synthetic data pipeline that composites real container scans with concealed objects from other scanners.</p>
+          <h3>X-ray-based concealed object detection &amp; classification</h3>
+          <p>Synthetic X-ray data generation and multi-view detection and classification for security screening.</p>
           <ul class="card__metrics"><li><b>92%</b> detection mAP</li><li><b>89%</b> classification acc.</li></ul>
-          <ul class="chips chips--sm"><li>Synthetic data</li><li>Object detection</li><li>Cross-domain</li></ul>
+          <ul class="chips chips--sm"><li>Synthetic data</li><li>Multi-view detection</li><li>Classification</li><li>Security screening</li></ul>
         </div>
         <div class="card__full" hidden>
           <h4>What I did</h4>
           <ul>
-            <li>Developed a synthetic X-ray data generation pipeline combining real cargo container scans with concealed-object imagery from different scanners to address limited labeled data for firearms, knives, weapons and drugs.</li>
-            <li>Designed detection and classification workflows using synthetic TOP/SIDE imagery that account for object placement, concealment conditions and cross-scanner imaging differences.</li>
+            <li>Developed a synthetic X-ray data generation pipeline to address limited annotated data for security screening applications.</li>
+            <li>Designed and implemented multi-view object detection and classification workflows, accounting for variations in object placement and imaging conditions.</li>
           </ul>
           <h4>Results</h4>
-          <ul><li>92% detection mAP and 89% classification accuracy on an exclusively real-world X-ray test set, demonstrating synthetic-to-real generalization.</li></ul>
+          <ul><li>92% detection mAP and 89% classification accuracy on an evaluation dataset, demonstrating strong model generalization.</li></ul>
         </div>
       </article>
 
@@ -580,7 +580,7 @@
       <div class="skill reveal">
         <h3><span class="skill__n mono">D</span>Domains</h3>
         <ul class="chips chips--lg">
-          <li>Cargo X-ray inspection</li><li>Medical &amp; surgical video</li><li>Industrial video management</li><li>Satellite / aerial imagery</li><li>Geospatial change detection</li>
+          <li>X-ray security screening</li><li>Medical &amp; surgical video</li><li>Industrial video management</li><li>Satellite / aerial imagery</li><li>Geospatial change detection</li>
         </ul>
       </div>
     </div>
